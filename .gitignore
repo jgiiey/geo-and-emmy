@@ -1,0 +1,4 @@
+story-video/node_modules/
+story-video/build/
+story-video/*.onnx
+story-video/voices-*.bin

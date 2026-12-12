@@ -1,0 +1,28 @@
+{
+  "title": "The Star Jar",
+  "voice": "af_heart",
+  "speed": 0.95,
+  "lines": [
+    {"text": "In this town, every couple shares a glass jar.", "shot": "town", "after": 0.5},
+    {"text": "Every time one of you does something kind for the other, a star falls into it.", "shot": "jarDrop", "after": 0.4},
+    {"text": "And when the jar is full, it glows, so everyone knows your love is real.", "shot": "jarGlow", "after": 0.6, "flash": true},
+    {"text": "Emmy's side filled up fast.", "shot": "emmyJar", "after": 0.3},
+    {"text": "Geo brought her matcha after class.", "shot": "matcha", "after": 0.3},
+    {"text": "He rode her home in the rain.", "shot": "rain", "after": 0.3},
+    {"text": "He stayed on call until she fell asleep.", "shot": "call", "after": 0.6},
+    {"text": "But Geo's side of the jar...", "shot": "jarPush", "after": 0.2},
+    {"text": "stayed empty.", "shot": "jarEmpty", "after": 0.8},
+    {"text": "Every night, Emmy checked it.", "shot": "nightCheck", "after": 0.3},
+    {"text": "Nothing. Not a single star.", "shot": "sadClose", "after": 0.6},
+    {"text": "She started to wonder if she was doing enough.", "shot": "bedSad", "after": 0.3},
+    {"text": "If she was enough.", "shot": "tearClose", "after": 0.9},
+    {"text": "So one night, she finally asked him.", "shot": "porch", "after": 0.3},
+    {"text": "Why doesn't your side ever fill up?", "shot": "ask", "after": 0.8},
+    {"text": "Geo just smiled, took her hand, and led her to his room.", "shot": "walk", "after": 0.3},
+    {"text": "He knelt down, and pulled something out from under his bed.", "shot": "kneel", "after": 0.5},
+    {"text": "Jars.", "shot": "reveal", "after": 0.6, "flash": true},
+    {"text": "Hundreds of tiny jars. And every single one of them was full.", "shot": "shelf", "after": 0.6},
+    {"text": "You kept giving me stars, he said.", "shot": "geoSmile", "after": 0.3},
+    {"text": "One jar was never going to be enough.", "shot": "finale", "after": 3.2, "flash": true}
+  ]
+}
